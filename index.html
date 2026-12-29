@@ -1,33 +1,84 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Resume</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Home</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <h1>My Resume</h1>
+<header>
+    <h1>My Portfolio</h1>
+    <p>Computer Science and Engineering Student</p>
+</header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="resume.html">Resume</a>
-        <a href="biodata.html">Bio-data</a>
-    </nav>
+<nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+    <button id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+</nav>
 
-    <h2>Welcome</h2>
+<main class="container">
+    <section class="hero">
+        <div>
+            <p class="tag">WELCOME TO MY WEBSITE</p>
+            <h2>Hello, I'm <span>Deepa Y</span></h2>
+            <h3>Computer Science and Engineering Student</h3>
+            <p>
+                I am an engineering student interested in programming,
+                web development and learning new technologies.
+                This website presents my resume and personal information.
+            </p>
 
-    <p>
-        Welcome to my personal resume website.
-    </p>
+            <a class="btn" href="resume.html">View My Resume</a>
+            <a class="btn secondary" href="biodata.html">View Bio-data</a>
+        </div>
+    </section>
 
-    <p>
-        This website contains my resume and bio-data.
-    </p>
+    <section>
+        <h2 class="section-title">About Me</h2>
+        <div class="card">
+            <p>
+                I am pursuing Bachelor of Engineering in Computer Science
+                and Engineering at Bangalore Institute of Technology.
+                I am developing my technical knowledge and practical
+                skills through academic activities and projects.
+            </p>
+        </div>
+    </section>
 
-    <button onclick="showMessage()">Click Me</button>
+    <section>
+        <h2 class="section-title">My Areas of Interest</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Programming</h3>
+                <p>Learning programming concepts and problem solving.</p>
+            </div>
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Creating websites using HTML, CSS and JavaScript.</p>
+            </div>
+            <div class="card">
+                <h3>Technology</h3>
+                <p>Exploring new tools and technologies.</p>
+            </div>
+        </div>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="contact">
+        <h2 class="section-title">Contact</h2>
+        <p>Email: deepa@email.com</p>
+        <p>Phone: 8105988695</p>
+    </section>
+</main>
 
+<footer>
+    <p>&copy; <span id="year"></span> Your Name. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>

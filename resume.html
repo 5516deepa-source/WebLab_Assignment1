@@ -1,47 +1,106 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Resume</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Resume</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
+<header>
     <h1>My Resume</h1>
+    <p>Academic and Professional Profile</p>
+</header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="resume.html">Resume</a>
-        <a href="biodata.html">Bio-data</a>
-    </nav>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html" class="active">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+    <button id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+</nav>
 
-    <h2>Career Objective</h2>
-    <p>
-        To build a successful career in the field of Computer Science
-        and continuously improve my technical skills.
-    </p>
+<main class="container">
 
-    <h2>Education</h2>
-    <ul>
-        <li>Bachelor of Engineering - Computer Science and Engineering</li>
-        <li>Pre-University Education</li>
-        <li>School Education</li>
-    </ul>
+    <section class="card">
+        <h2>Deepa Y</h2>
+        <p>Computer Science and Engineering Student</p>
+        <p>Email: deepa@email.com</p>
+        <p>Phone: 8105988695</p>
+    </section>
 
-    <h2>Technical Skills</h2>
-    <ul>
-        <li>C Programming</li>
-        <li>Python</li>
-        <li>HTML and CSS</li>
-        <li>JavaScript</li>
-    </ul>
+    <section class="card">
+        <h2>Career Objective</h2>
+        <p>
+            To build a successful career in the field of Computer Science
+            by applying my technical knowledge, improving my programming
+            skills and contributing to practical projects.
+        </p>
+    </section>
 
-    <h2>Projects</h2>
-    <p>Resume and Bio-data Website</p>
+    <section class="card">
+        <h2>Educational Qualification</h2>
+        <table>
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Year</th>
+            </tr>
+            <tr>
+                <td>B.E. CSE</td>
+                <td>Bangalore Institute of Technology</td>
+                <td>2024–Present</td>
+            </tr>
+            <tr>
+                <td>PUC</td>
+                <td>Darsha Academy</td>
+                <td>2022</td>
+            </tr>
+            <tr>
+                <td>SSLC</td>
+                <td>Yuvalok High School</td>
+                <td>2020</td>
+            </tr>
+        </table>
+    </section>
 
-    <h2>Personal Details</h2>
-    <p>Name: Deepa Y</p>
-    <p>Email: 5516deepa@email.com</p>
-    <p>Phone: 8105916695</p>
+    <section class="card">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>C Programming</li>
+            <li>Python</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </section>
 
+    <section class="card">
+        <h2>Projects</h2>
+        <h3>Resume and Bio-data Website</h3>
+        <p>
+            Developed a multi-page personal website using HTML, CSS
+            and JavaScript to display resume and bio-data information.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Personal Strengths</h2>
+        <ul>
+            <li>Willingness to learn</li>
+            <li>Problem-solving interest</li>
+            <li>Teamwork</li>
+            <li>Adaptability</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; <span id="year"></span> Your Name. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
+</html>

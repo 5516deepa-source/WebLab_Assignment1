@@ -1,40 +1,100 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Bio-data</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Bio-data</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
+<header>
     <h1>My Bio-data</h1>
+    <p>Personal Information</p>
+</header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="resume.html">Resume</a>
-        <a href="biodata.html">Bio-data</a>
-    </nav>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html" class="active">Bio-data</a>
+    <button id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+</nav>
 
-    <h2>Personal Information</h2>
+<main class="container">
 
-    <p><b>Name:</b> Deepa Y</p>
-    <p><b>Date of Birth:</b> 04/10/2026</p>
-    <p><b>Gender:</b> Female</p>
-    <p><b>Nationality:</b> Indian</p>
-    <p><b>Languages Known:</b> Kannada, English, Hindi</p>
+    <section class="card">
+        <h2>Personal Details</h2>
 
-    <h2>Contact Information</h2>
+        <table>
+            <tr>
+                <th>Name</th>
+                <td>Deepa Y</td>
+            </tr>
+            <tr>
+                <th>Date of Birth</th>
+                <td>04/10/2026</td>
+            </tr>
+            <tr>
+                <th>Gender</th>
+                <td>Female</td>
+            </tr>
+            <tr>
+                <th>Nationality</th>
+                <td>Indian</td>
+            </tr>
+            <tr>
+                <th>Languages Known</th>
+                <td>Tamil,Kannada,English</td>
+            </tr>
+            <tr>
+                <th>Address</th>
+                <td>Bangalore</td>
+            </tr>
+            <tr>
+                <th>Email</th>
+                <td>deepa@email.com</td>
+            </tr>
+            <tr>
+                <th>Phone</th>
+                <td>8105988695</td>
+            </tr>
+        </table>
+    </section>
 
-    <p><b>Email:</b> 5516deepa@email.com</p>
-    <p><b>Phone:</b> 8105916695</p>
+    <section class="card">
+        <h2>Educational Details</h2>
+        <p><strong>Course:</strong> Bachelor of Engineering</p>
+        <p><strong>Branch:</strong> Computer Science and Engineering</p>
+        <p><strong>College:</strong> Bangalore Institute of Technology</p>
+    </section>
 
-    <h2>Hobbies</h2>
+    <section class="card">
+        <h2>Hobbies and Interests</h2>
+        <ul>
+            <li>Reading</li>
+            <li>Learning new technologies</li>
+            <li>Listening to music</li>
+        </ul>
+    </section>
 
-    <ul>
-        <li>Reading</li>
-        <li>Learning new technologies</li>
-        <li>Listening to music</li>
-    </ul>
+    <section class="card">
+        <h2>Declaration</h2>
+        <p>
+            I hereby declare that the information provided above
+            is true and correct to the best of my knowledge.
+        </p>
+        <p><strong>Place:</strong> Bengaluru</p>
+        <p><strong>Date:</strong> <span id="today"></span></p>
+        <p><strong>Signature:</strong> Your Name</p>
+    </section>
 
+</main>
+
+<footer>
+    <p>&copy; <span id="year"></span> Your Name. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
