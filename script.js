@@ -26,3 +26,18 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+$(document).ready(function () {
+
+    $("#toggleInfo").click(function () {
+
+        $("#moreInfo").slideToggle();
+
+        if ($(this).text() === "Show More") {
+            $(this).text("Show Less");
+        } else {
+            $(this).text("Show More");
+        }
+
+    });
+
+});
